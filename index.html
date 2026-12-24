@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta name="theme-color" content="#09090b">
+
+    <title>notes</title>
+
+    <link rel="stylesheet" href="css/tailwind.css">
+
+    <script src="js/notes.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Midnight Background -->
+    <div class="night-sky" aria-hidden="true">
+
+        <div class="ambient-glow glow-one"></div>
+
+        <div class="ambient-glow glow-two"></div>
+
+        <div id="stars"></div>
+
+        <div id="shootingStar" class="shooting-star"></div>
+
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-content">
+
+            <a href="#" class="brand">
+                notes.
+            </a>
+
+            <button
+                id="sound"
+                class="sound-button"
+                aria-label="Play background music"
+                aria-pressed="false">
+
+                <span class="sound-wave">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </span>
+
+                <span id="soundLabel">Sound off</span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Sticky Notes -->
+    <main class="main">
+
+        <div id="notes" class="notes"></div>
+
+    </main>
+
+    <!-- Welcome Modal -->
+    <dialog id="welcomeModal"
+        aria-labelledby="welcomeMessage">
+
+        <div class="welcome-content">
+
+            <div class="welcome-heart" aria-hidden="true">
+                ♡
+            </div>
+
+            <p id="welcomeMessage">
+                These are the only notes I have left,
+                since I lost the others.
+            </p>
+
+            <button id="enterButton" class="enter-button">
+                open notes
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- Personal Letter Modal -->
+    <dialog id="reader" aria-labelledby="letterTitle">
+
+        <article id="letter" class="letter">
+
+            <div class="letter-header">
+
+                <span id="letterId"
+                    class="letter-number">
+                </span>
+
+                <button
+                    id="closeReader"
+                    class="close-button"
+                    aria-label="Close note">
+
+                    ×
+
+                </button>
+
+            </div>
+
+            <h1 id="letterTitle" class="sr-only"></h1>
+
+            <div class="letter-heart" aria-hidden="true">
+                ♡
+            </div>
+
+            <p id="letterBody" class="letter-message"></p>
+
+            <div class="letter-end" aria-hidden="true">
+                ✧
+            </div>
+
+        </article>
+
+    </dialog>
+
+    <!-- Background Music -->
+    <audio
+        id="music"
+        src="assets/music.mp3"
+        preload="auto"
+        loop>
+    </audio>
+
+</body>
+</html>
